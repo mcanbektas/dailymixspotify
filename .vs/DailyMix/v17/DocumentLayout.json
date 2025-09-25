@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sklfr\\Desktop\\daily-mix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|c:\\users\\sklfr\\desktop\\daily-mix\\src\\dailymix.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|solutionrelative:src\\dailymix.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|c:\\users\\sklfr\\desktop\\daily-mix\\src\\dailymix.worker\\setup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|solutionrelative:src\\dailymix.worker\\setup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|c:\\users\\sklfr\\desktop\\daily-mix\\src\\dailymix.worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|solutionrelative:src\\dailymix.worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|c:\\users\\sklfr\\desktop\\daily-mix\\src\\dailymix.worker\\dailyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|solutionrelative:src\\dailymix.worker\\dailyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|c:\\users\\sklfr\\desktop\\daily-mix\\src\\dailymix.worker\\authbootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|solutionrelative:src\\dailymix.worker\\authbootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|c:\\users\\sklfr\\desktop\\daily-mix\\src\\dailymix.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|solutionrelative:src\\dailymix.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|c:\\users\\sklfr\\desktop\\daily-mix\\src\\dailymix.worker\\setupwizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5162C45C-D750-4268-9C79-7B490F40794A}|src\\DailyMix.Worker\\DailyMix.Worker.csproj|solutionrelative:src\\dailymix.worker\\setupwizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DailyConfig.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\DailyConfig.cs",
+              "RelativeDocumentMoniker": "src\\DailyMix.Worker\\DailyConfig.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\DailyConfig.cs",
+              "RelativeToolTip": "src\\DailyMix.Worker\\DailyConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:28:33.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SetupWizard.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\SetupWizard.cs",
+              "RelativeDocumentMoniker": "src\\DailyMix.Worker\\SetupWizard.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\SetupWizard.cs",
+              "RelativeToolTip": "src\\DailyMix.Worker\\SetupWizard.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAqwJwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:17:32.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\Program.cs",
+              "RelativeDocumentMoniker": "src\\DailyMix.Worker\\Program.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\Program.cs",
+              "RelativeToolTip": "src\\DailyMix.Worker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:09:20.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthBootstrap.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\AuthBootstrap.cs",
+              "RelativeDocumentMoniker": "src\\DailyMix.Worker\\AuthBootstrap.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\AuthBootstrap.cs",
+              "RelativeToolTip": "src\\DailyMix.Worker\\AuthBootstrap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:56:16.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\Worker.cs",
+              "RelativeDocumentMoniker": "src\\DailyMix.Worker\\Worker.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\Worker.cs",
+              "RelativeToolTip": "src\\DailyMix.Worker\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:53:15.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\DailyMix.Worker\\appsettings.json",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\appsettings.json",
+              "RelativeToolTip": "src\\DailyMix.Worker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-24T08:42:31.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Setup.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\Setup.cs",
+              "RelativeDocumentMoniker": "src\\DailyMix.Worker\\Setup.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\daily-mix\\src\\DailyMix.Worker\\Setup.cs",
+              "RelativeToolTip": "src\\DailyMix.Worker\\Setup.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:15:25.346Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

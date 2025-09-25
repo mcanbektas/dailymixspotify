@@ -1,0 +1,116 @@
+2025-09-25 10:19:17.040 +03:00 [INF] ✔ Refresh token kaydedildi: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\bin\Debug\net9.0\can
+2025-09-25 10:19:34.626 +03:00 [INF] DailyMix starting...
+2025-09-25 10:19:34.633 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-25 10:19:34.645 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-25)
+2025-09-25 10:19:34.703 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-25 10:19:34.706 +03:00 [INF] Hosting environment: Development
+2025-09-25 10:19:34.708 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-25 10:19:34.963 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-25 10:19:35.502 +03:00 [INF] Existing in playlist: 15
+2025-09-25 10:19:36.057 +03:00 [INF] User library overlaps: 5
+2025-09-25 10:19:36.233 +03:00 [WRN] Recommendations çağrısı başarısız (seedA=3TVXtAsR1Inumwj472S9r4,5wyWp867LWGjFmYZXVSFnZ, seedT=1C7KSXR2GVxknex6I4ANco,1ADD9LXHwmBIZYyWJgn7lc).
+SpotifyAPI.Web.APIException: Exception of type 'SpotifyAPI.Web.APIException' was thrown.
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 273
+2025-09-25 10:19:36.377 +03:00 [WRN] Recommendations çağrısı başarısız (seedA=3TVXtAsR1Inumwj472S9r4,5wyWp867LWGjFmYZXVSFnZ, seedT=).
+SpotifyAPI.Web.APIException: Exception of type 'SpotifyAPI.Web.APIException' was thrown.
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 273
+2025-09-25 10:19:36.510 +03:00 [WRN] Recommendations çağrısı başarısız (seedA=, seedT=1C7KSXR2GVxknex6I4ANco,1ADD9LXHwmBIZYyWJgn7lc,3zx60vlUCgxx1MDNHuifUc).
+SpotifyAPI.Web.APIException: Exception of type 'SpotifyAPI.Web.APIException' was thrown.
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 273
+2025-09-25 10:19:36.854 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 11 recommended tracks...
+2025-09-25 10:19:37.055 +03:00 [INF] Playlist replaced with 11 tracks.
+2025-09-25 10:19:37.072 +03:00 [INF] Daily job finished. LastRunDate=2025-09-25
+2025-09-25 10:19:37.075 +03:00 [INF] Next run at "2025-09-26T00:05:00.0000000" (TR) ~ "13:45:25.3581622" from now.
+2025-09-25 10:53:25.259 +03:00 [INF] ✔ Refresh token kaydedildi: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\bin\Debug\net9.0\can
+2025-09-25 10:53:29.772 +03:00 [INF] DailyMix starting...
+2025-09-25 10:53:29.777 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-25 10:53:29.789 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-25)
+2025-09-25 10:53:29.802 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-25 10:53:29.809 +03:00 [INF] Hosting environment: Development
+2025-09-25 10:53:29.810 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-25 10:53:30.035 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-25 10:53:30.510 +03:00 [INF] Existing in playlist: 11
+2025-09-25 10:53:31.167 +03:00 [INF] User library overlaps: 1
+2025-09-25 10:53:31.341 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,3ZuBEj9ppJe8GSdKaMTfMN, seedT=1P9UgwrLb7B7LvyOrfKIIR,59oWfn33izZh6jJAALY2PG)
+2025-09-25 10:53:31.470 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,3ZuBEj9ppJe8GSdKaMTfMN, seedT=)
+2025-09-25 10:53:31.587 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=, seedT=1P9UgwrLb7B7LvyOrfKIIR,59oWfn33izZh6jJAALY2PG,1ADD9LXHwmBIZYyWJgn7lc)
+2025-09-25 10:53:33.136 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 50 recommended tracks...
+2025-09-25 10:53:33.397 +03:00 [INF] Playlist replaced with 50 tracks.
+2025-09-25 10:53:33.408 +03:00 [INF] Daily job finished. LastRunDate=2025-09-25
+2025-09-25 10:53:33.410 +03:00 [INF] Next run at "2025-09-26T00:05:00.0000000" (TR) ~ "13:11:30.2131886" from now.
+2025-09-25 13:03:59.583 +03:00 [INF] DailyMix starting...
+2025-09-25 13:03:59.645 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-25 13:03:59.661 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-25)
+2025-09-25 13:03:59.783 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-25 13:03:59.794 +03:00 [INF] Hosting environment: Development
+2025-09-25 13:03:59.796 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-25 13:04:00.375 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-25 13:04:01.268 +03:00 [INF] Existing in playlist: 50
+2025-09-25 13:04:01.937 +03:00 [INF] User library overlaps: 12
+2025-09-25 13:04:02.123 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40)
+2025-09-25 13:04:02.257 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=)
+2025-09-25 13:04:02.403 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40,5FGtzUgxycYideaPBFdkaV)
+2025-09-25 13:04:03.969 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 5 recommended tracks...
+2025-09-25 13:04:04.673 +03:00 [INF] Playlist replaced with 5 tracks.
+2025-09-25 13:04:04.685 +03:00 [INF] Daily job finished. LastRunDate=2025-09-25
+2025-09-25 13:04:04.688 +03:00 [INF] Next run at "2025-09-26T00:05:00.0000000" (TR) ~ "11:01:00.3413314" from now.
+2025-09-25 13:04:55.359 +03:00 [INF] DailyMix starting...
+2025-09-25 13:04:55.407 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-25 13:04:55.423 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-25)
+2025-09-25 13:04:55.460 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-25 13:04:55.471 +03:00 [INF] Hosting environment: Development
+2025-09-25 13:04:55.474 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-25 13:04:56.111 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-25 13:04:56.565 +03:00 [INF] Existing in playlist: 5
+2025-09-25 13:04:57.318 +03:00 [INF] User library overlaps: 0
+2025-09-25 13:04:57.510 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40)
+2025-09-25 13:04:57.656 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=)
+2025-09-25 13:04:57.798 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40,5FGtzUgxycYideaPBFdkaV)
+2025-09-25 13:04:59.520 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 50 recommended tracks...
+2025-09-25 13:04:59.846 +03:00 [INF] Playlist replaced with 50 tracks.
+2025-09-25 13:04:59.858 +03:00 [INF] Daily job finished. LastRunDate=2025-09-25
+2025-09-25 13:04:59.862 +03:00 [INF] Next run at "2025-09-26T00:05:00.0000000" (TR) ~ "11:00:04.5793307" from now.
+2025-09-25 13:05:27.877 +03:00 [INF] DailyMix starting...
+2025-09-25 13:05:27.922 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-25 13:05:27.939 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-25)
+2025-09-25 13:05:27.966 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-25 13:05:27.976 +03:00 [INF] Hosting environment: Development
+2025-09-25 13:05:27.978 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-25 13:05:28.575 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-25 13:05:29.688 +03:00 [INF] Existing in playlist: 50
+2025-09-25 13:05:30.350 +03:00 [INF] User library overlaps: 12
+2025-09-25 13:05:30.544 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40)
+2025-09-25 13:05:30.686 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=)
+2025-09-25 13:05:30.818 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40,5FGtzUgxycYideaPBFdkaV)
+2025-09-25 13:05:32.337 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 5 recommended tracks...
+2025-09-25 13:05:32.609 +03:00 [INF] Playlist replaced with 5 tracks.
+2025-09-25 13:05:32.628 +03:00 [INF] Daily job finished. LastRunDate=2025-09-25
+2025-09-25 13:05:32.631 +03:00 [INF] Next run at "2025-09-26T00:05:00.0000000" (TR) ~ "10:59:32.0634072" from now.
+2025-09-25 13:05:43.446 +03:00 [INF] DailyMix starting...
+2025-09-25 13:05:43.497 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-25 13:05:43.514 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-25)
+2025-09-25 13:05:43.543 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-25 13:05:43.553 +03:00 [INF] Hosting environment: Development
+2025-09-25 13:05:43.556 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-25 13:05:44.110 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-25 13:05:44.554 +03:00 [INF] Existing in playlist: 5
+2025-09-25 13:05:45.151 +03:00 [INF] User library overlaps: 0
+2025-09-25 13:05:45.327 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40)
+2025-09-25 13:05:45.461 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=5wyWp867LWGjFmYZXVSFnZ,4WZGDpNwrC0vNQyl9QzF7d, seedT=)
+2025-09-25 13:05:45.591 +03:00 [WRN] Recommendations 4xx/5xx: Status="NotFound" Message=Exception of type 'SpotifyAPI.Web.APIException' was thrown. Body= (seedA=, seedT=1ADD9LXHwmBIZYyWJgn7lc,0gyO8zq1Hw5GTQ33EXcc40,5FGtzUgxycYideaPBFdkaV)
+2025-09-25 13:05:46.942 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 50 recommended tracks...
+2025-09-25 13:05:47.234 +03:00 [INF] Playlist replaced with 50 tracks.
+2025-09-25 13:05:47.248 +03:00 [INF] Daily job finished. LastRunDate=2025-09-25
+2025-09-25 13:05:47.251 +03:00 [INF] Next run at "2025-09-26T00:05:00.0000000" (TR) ~ "10:59:16.4888517" from now.

@@ -1,0 +1,150 @@
+2025-09-24 16:15:27.811 +03:00 [INF] DailyMix starting...
+2025-09-24 16:15:27.861 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-24 16:15:27.879 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 16:15:27.896 +03:00 [WRN] daily-config.json bulunamadı. Kurulum sihirbazını çalıştırın.
+2025-09-24 16:15:27.934 +03:00 [INF] Daily job finished. LastRunDate=2025-09-24
+2025-09-24 16:15:27.937 +03:00 [INF] Next run at "2025-09-25T00:05:00.0000000" (TR) ~ "07:49:32.1238407" from now.
+2025-09-24 16:15:27.948 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 16:15:27.951 +03:00 [INF] Hosting environment: Development
+2025-09-24 16:15:27.952 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 16:15:35.420 +03:00 [INF] Application is shutting down...
+2025-09-24 16:15:45.799 +03:00 [INF] DailyMix starting...
+2025-09-24 16:15:45.872 +03:00 [INF] Worker started. LastRunDate=2025-09-24
+2025-09-24 16:15:45.891 +03:00 [INF] Next run at "2025-09-25T00:05:00.0000000" (TR) ~ "07:49:14.1126283" from now.
+2025-09-24 16:15:45.922 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 16:15:45.925 +03:00 [INF] Hosting environment: Development
+2025-09-24 16:15:45.927 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 16:16:08.212 +03:00 [INF] Application is shutting down...
+2025-09-24 16:21:39.601 +03:00 [INF] DailyMix starting...
+2025-09-24 16:21:39.647 +03:00 [INF] Worker started. LastRunDate=2025-09-24
+2025-09-24 16:21:39.661 +03:00 [INF] Next run at "2025-09-25T00:05:00.0000000" (TR) ~ "07:43:20.3431826" from now.
+2025-09-24 16:21:39.670 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 16:21:39.672 +03:00 [INF] Hosting environment: Development
+2025-09-24 16:21:39.674 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 16:37:18.365 +03:00 [INF] DailyMix starting...
+2025-09-24 16:37:18.440 +03:00 [INF] Worker started. LastRunDate=2025-09-24
+2025-09-24 16:37:18.458 +03:00 [INF] Next run at "2025-09-25T00:05:00.0000000" (TR) ~ "07:27:41.5452992" from now.
+2025-09-24 16:37:18.469 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 16:37:18.471 +03:00 [INF] Hosting environment: Development
+2025-09-24 16:37:18.473 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 17:03:58.399 +03:00 [INF] DailyMix starting...
+2025-09-24 17:03:58.444 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-24 17:03:58.461 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 17:03:58.565 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 17:03:58.577 +03:00 [INF] Hosting environment: Development
+2025-09-24 17:03:58.578 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 17:03:59.163 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 17:03:59.827 +03:00 [INF] Recently played unique track count: 18
+2025-09-24 17:03:59.832 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 18 tracks...
+2025-09-24 17:04:00.111 +03:00 [INF] Playlist replaced with 18 items.
+2025-09-24 17:04:00.123 +03:00 [INF] Daily job finished. LastRunDate=2025-09-24
+2025-09-24 17:04:00.127 +03:00 [INF] Next run at "2025-09-25T00:05:00.0000000" (TR) ~ "07:01:01.5414068" from now.
+2025-09-24 17:11:52.952 +03:00 [INF] DailyMix starting...
+2025-09-24 17:11:52.998 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-24 17:11:53.016 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 17:11:53.119 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 17:11:53.130 +03:00 [INF] Hosting environment: Development
+2025-09-24 17:11:53.132 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 17:11:53.677 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 17:11:54.461 +03:00 [WRN] Recommendations çağrısı başarısız (seedA=5wyWp867LWGjFmYZXVSFnZ,6bGOmNBU1AOgttgOjh0ldf,51DevdOxIJin6DB1FXJpD1, seedT=1ADD9LXHwmBIZYyWJgn7lc,47HO9kBa3furwWwK4x1swR).
+SpotifyAPI.Web.APIException: Exception of type 'SpotifyAPI.Web.APIException' was thrown.
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 221
+2025-09-24 17:11:54.616 +03:00 [WRN] Recommendations çağrısı başarısız (seedA=5wyWp867LWGjFmYZXVSFnZ,6bGOmNBU1AOgttgOjh0ldf,51DevdOxIJin6DB1FXJpD1,3iAhNz3e31lBuXYOsqGsf3, seedT=).
+SpotifyAPI.Web.APIException: Exception of type 'SpotifyAPI.Web.APIException' was thrown.
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 221
+2025-09-24 17:11:54.745 +03:00 [WRN] Recommendations çağrısı başarısız (seedA=, seedT=1ADD9LXHwmBIZYyWJgn7lc,47HO9kBa3furwWwK4x1swR,708rC3znkNtgUAKFlzVIc1).
+SpotifyAPI.Web.APIException: Exception of type 'SpotifyAPI.Web.APIException' was thrown.
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 221
+2025-09-24 17:11:55.076 +03:00 [INF] Replacing playlist 1ZLoi3jGqtEJ9ngVDCfdad with 15 recommended tracks...
+2025-09-24 17:11:55.296 +03:00 [INF] Playlist replaced with 15 tracks.
+2025-09-24 17:11:55.313 +03:00 [INF] Daily job finished. LastRunDate=2025-09-24
+2025-09-24 17:11:55.317 +03:00 [INF] Next run at "2025-09-25T00:05:00.0000000" (TR) ~ "06:53:06.9869034" from now.
+2025-09-24 18:06:06.350 +03:00 [INF] DailyMix starting...
+2025-09-24 18:06:06.395 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-24 18:06:06.412 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 18:06:06.522 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 18:06:06.528 +03:00 [INF] Hosting environment: Development
+2025-09-24 18:06:06.535 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 18:06:07.158 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 18:06:08.050 +03:00 [INF] Existing in playlist: 15
+2025-09-24 18:06:09.127 +03:00 [ERR] Loop error; retry in 1 minute.
+SpotifyAPI.Web.APIException: Insufficient client scope
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 232
+   at DailyMix.Worker.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 51
+2025-09-24 18:07:09.168 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 18:07:09.457 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 18:07:10.001 +03:00 [INF] Existing in playlist: 15
+2025-09-24 18:07:10.586 +03:00 [ERR] Loop error; retry in 1 minute.
+SpotifyAPI.Web.APIException: Insufficient client scope
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 232
+   at DailyMix.Worker.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 51
+2025-09-24 18:07:19.617 +03:00 [INF] Application is shutting down...
+2025-09-24 18:10:27.946 +03:00 [INF] DailyMix starting...
+2025-09-24 18:10:27.990 +03:00 [INF] Worker started. LastRunDate=(none)
+2025-09-24 18:10:28.012 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 18:10:28.037 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-24 18:10:28.048 +03:00 [INF] Hosting environment: Development
+2025-09-24 18:10:28.050 +03:00 [INF] Content root path: C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker
+2025-09-24 18:10:28.589 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 18:10:29.197 +03:00 [INF] Existing in playlist: 15
+2025-09-24 18:10:29.825 +03:00 [ERR] Loop error; retry in 1 minute.
+SpotifyAPI.Web.APIException: Insufficient client scope
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 232
+   at DailyMix.Worker.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 51
+2025-09-24 18:11:29.845 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 18:11:30.083 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 18:11:30.595 +03:00 [INF] Existing in playlist: 15
+2025-09-24 18:11:31.145 +03:00 [ERR] Loop error; retry in 1 minute.
+SpotifyAPI.Web.APIException: Insufficient client scope
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 232
+   at DailyMix.Worker.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 51
+2025-09-24 18:12:31.150 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 18:12:31.429 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 18:12:31.955 +03:00 [INF] Existing in playlist: 15
+2025-09-24 18:12:32.510 +03:00 [ERR] Loop error; retry in 1 minute.
+SpotifyAPI.Web.APIException: Insufficient client scope
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 232
+   at DailyMix.Worker.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 51
+2025-09-24 18:13:32.533 +03:00 [INF] Daily job will run now. (prev=(none), today=2025-09-24)
+2025-09-24 18:13:32.777 +03:00 [INF] Spotify client created with refreshed access token.
+2025-09-24 18:13:33.244 +03:00 [INF] Existing in playlist: 15
+2025-09-24 18:13:33.853 +03:00 [ERR] Loop error; retry in 1 minute.
+SpotifyAPI.Web.APIException: Insufficient client scope
+   at SpotifyAPI.Web.Http.APIConnector.ProcessErrors(IResponse response)
+   at SpotifyAPI.Web.Http.APIConnector.DoRequest(IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.DoSerializedRequest[T](IRequest request, CancellationToken cancel)
+   at SpotifyAPI.Web.Http.APIConnector.SendAPIRequest[T](Uri uri, HttpMethod method, IDictionary`2 parameters, Object body, IDictionary`2 headers, CancellationToken cancel)
+   at DailyMix.Worker.Worker.RunDailyJobAsync(CancellationToken ct) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 232
+   at DailyMix.Worker.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\sklfr\Desktop\daily-mix\src\DailyMix.Worker\Worker.cs:line 51
